@@ -29,15 +29,15 @@ export default function Navbar() {
                     {/* Logo */}
                     <Link href="/" className="flex items-center gap-2 group">
                         <Image
-                            src="/logo.png"
-                            alt="WHOME Logo"
+                            src="/icon.jpeg"
+                            alt="MADUN NET Logo"
                             width={72}
                             height={72}
-                            className="group-hover:scale-105 transition-transform"
+                            className="group-hover:scale-105 transition-transform rounded-lg"
                         />
                         <div className="flex flex-col">
                             <span className={`text-xl font-extrabold tracking-wider transition-colors font-[family-name:var(--font-orbitron)] ${isScrolled ? 'text-gradient' : 'text-white'}`}>
-                                WHOME
+                                MADUN NET
                             </span>
                             <span className={`text-[10px] transition-colors ${isScrolled ? 'text-foreground-muted' : 'text-white/70'}`}>
                                 Internet Provider

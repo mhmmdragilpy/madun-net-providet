@@ -1,29 +1,29 @@
 @import "tailwindcss";
 
 :root {
-  /* WHOME Brand Colors - Red & Blue */
-  --primary: #dc2626;
-  --primary-dark: #b91c1c;
-  --primary-light: #ef4444;
+  /* MADUN NET Brand Colors - Orange & Dark Gray */
+  --primary: #f97316;
+  --primary-dark: #ea580c;
+  --primary-light: #fb923c;
 
-  /* Secondary - Blue */
-  --secondary: #2563eb;
-  --secondary-dark: #1d4ed8;
-  --secondary-light: #3b82f6;
+  /* Secondary - Dark Gray */
+  --secondary: #374151;
+  --secondary-dark: #1f2937;
+  --secondary-light: #4b5563;
 
   /* Accent */
-  --accent: #06b6d4;
-  --accent-dark: #0891b2;
+  --accent: #ff7c43;
+  --accent-dark: #ea580c;
 
   /* Background */
   --background: #ffffff;
-  --background-secondary: #fafafa;
-  --foreground: #0f172a;
-  --foreground-muted: #64748b;
+  --background-secondary: #f9fafb;
+  --foreground: #111827;
+  --foreground-muted: #6b7280;
 
   /* Card */
   --card: #ffffff;
-  --card-border: #e2e8f0;
+  --card-border: #e5e7eb;
 
   /* Success/Error */
   --success: #10b981;
@@ -33,24 +33,24 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --primary: #ef4444;
-    --primary-dark: #dc2626;
-    --primary-light: #f87171;
+    --primary: #fb923c;
+    --primary-dark: #f97316;
+    --primary-light: #fdba74;
 
-    --secondary: #3b82f6;
-    --secondary-dark: #2563eb;
-    --secondary-light: #60a5fa;
+    --secondary: #4b5563;
+    --secondary-dark: #374151;
+    --secondary-light: #6b7280;
 
-    --accent: #22d3ee;
-    --accent-dark: #06b6d4;
+    --accent: #ffab76;
+    --accent-dark: #ff7c43;
 
-    --background: #0f172a;
-    --background-secondary: #1e293b;
-    --foreground: #f1f5f9;
-    --foreground-muted: #94a3b8;
+    --background: #111827;
+    --background-secondary: #1f2937;
+    --foreground: #f9fafb;
+    --foreground-muted: #9ca3af;
 
-    --card: #1e293b;
-    --card-border: #334155;
+    --card: #1f2937;
+    --card-border: #374151;
   }
 }
 
@@ -96,39 +96,39 @@ body {
 
 @media (prefers-color-scheme: dark) {
   .glass {
-    background: rgba(15, 23, 42, 0.85);
+    background: rgba(17, 24, 39, 0.85);
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   }
 }
 
-/* WHOME Gradient - Red to Blue */
+/* MADUN NET Gradient - Orange to Dark Gray */
 .gradient-primary {
   background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
 }
 
 .gradient-hero {
-  background: linear-gradient(135deg, #dc2626 0%, #1d4ed8 50%, #0f172a 100%);
+  background: linear-gradient(135deg, #f97316 0%, #374151 50%, #111827 100%);
 }
 
-.gradient-red-blue {
-  background: linear-gradient(135deg, #ef4444 0%, #3b82f6 100%);
+.gradient-orange-gray {
+  background: linear-gradient(135deg, #fb923c 0%, #4b5563 100%);
 }
 
 /* Modern mesh gradient background */
 .mesh-bg {
-  background-color: #0f172a;
+  background-color: #111827;
   background-image:
-    radial-gradient(at 40% 20%, rgba(220, 38, 38, 0.4) 0px, transparent 50%),
-    radial-gradient(at 80% 0%, rgba(37, 99, 235, 0.4) 0px, transparent 50%),
-    radial-gradient(at 0% 50%, rgba(220, 38, 38, 0.3) 0px, transparent 50%),
-    radial-gradient(at 80% 50%, rgba(37, 99, 235, 0.3) 0px, transparent 50%),
-    radial-gradient(at 0% 100%, rgba(37, 99, 235, 0.3) 0px, transparent 50%),
-    radial-gradient(at 80% 100%, rgba(220, 38, 38, 0.2) 0px, transparent 50%);
+    radial-gradient(at 40% 20%, rgba(249, 115, 22, 0.4) 0px, transparent 50%),
+    radial-gradient(at 80% 0%, rgba(55, 65, 81, 0.4) 0px, transparent 50%),
+    radial-gradient(at 0% 50%, rgba(249, 115, 22, 0.3) 0px, transparent 50%),
+    radial-gradient(at 80% 50%, rgba(55, 65, 81, 0.3) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, rgba(55, 65, 81, 0.3) 0px, transparent 50%),
+    radial-gradient(at 80% 100%, rgba(249, 115, 22, 0.2) 0px, transparent 50%);
 }
 
 /* Animated gradient */
 .animated-gradient {
-  background: linear-gradient(-45deg, #dc2626, #1d4ed8, #dc2626, #2563eb);
+  background: linear-gradient(-45deg, #f97316, #374151, #f97316, #4b5563);
   background-size: 400% 400%;
   animation: gradient-shift 15s ease infinite;
 }
@@ -167,13 +167,13 @@ body {
 }
 
 .particles::before {
-  background: rgba(220, 38, 38, 0.4);
+  background: rgba(249, 115, 22, 0.4);
   top: 10%;
   left: 10%;
 }
 
 .particles::after {
-  background: rgba(37, 99, 235, 0.4);
+  background: rgba(55, 65, 81, 0.4);
   bottom: 10%;
   right: 10%;
   animation-delay: 4s;
@@ -228,11 +228,11 @@ body {
 
   0%,
   100% {
-    box-shadow: 0 0 20px rgba(220, 38, 38, 0.3);
+    box-shadow: 0 0 20px rgba(249, 115, 22, 0.3);
   }
 
   50% {
-    box-shadow: 0 0 40px rgba(220, 38, 38, 0.5), 0 0 60px rgba(37, 99, 235, 0.3);
+    box-shadow: 0 0 40px rgba(249, 115, 22, 0.5), 0 0 60px rgba(55, 65, 81, 0.3);
   }
 }
 
@@ -279,7 +279,7 @@ body {
 }
 
 .hover-glow:hover {
-  box-shadow: 0 0 30px rgba(220, 38, 38, 0.3), 0 0 60px rgba(37, 99, 235, 0.2);
+  box-shadow: 0 0 30px rgba(249, 115, 22, 0.3), 0 0 60px rgba(55, 65, 81, 0.2);
 }
 
 /* Button styles */
@@ -290,7 +290,7 @@ body {
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(220, 38, 38, 0.4);
+  box-shadow: 0 10px 30px rgba(249, 115, 22, 0.4);
 }
 
 .btn-secondary {
@@ -300,7 +300,7 @@ body {
 
 .btn-secondary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.4);
+  box-shadow: 0 10px 30px rgba(55, 65, 81, 0.4);
 }
 
 /* Interactive card */

@@ -19,20 +19,20 @@ const orbitron = Orbitron({
 });
 
 export const metadata: Metadata = {
-  title: "WHOME - Internet Rumah Cepat & Stabil",
-  description: "Penyedia layanan internet rumah terpercaya dengan koneksi cepat dan stabil. Paket mulai dari Rp150.000/bulan dengan kecepatan hingga 25 Mbps.",
-  keywords: ["internet rumah", "wifi rumah", "provider internet", "WHOME", "internet cepat", "internet murah"],
-  authors: [{ name: "WHOME" }],
+  title: "MADUN NET - Internet Rumah Cepat & Stabil",
+  description: "Penyedia layanan internet rumah terpercaya dengan koneksi cepat dan stabil. Paket mulai dari Rp150.000/bulan dengan kecepatan hingga 50 Mbps.",
+  keywords: ["internet rumah", "wifi rumah", "provider internet", "MADUN NET", "internet cepat", "internet murah"],
+  authors: [{ name: "MADUN NET" }],
   openGraph: {
-    title: "WHOME - Internet Rumah Cepat & Stabil",
+    title: "MADUN NET - Internet Rumah Cepat & Stabil",
     description: "Penyedia layanan internet rumah terpercaya dengan koneksi cepat dan stabil.",
     type: "website",
     locale: "id_ID",
-    siteName: "WHOME",
+    siteName: "MADUN NET",
   },
   twitter: {
     card: "summary_large_image",
-    title: "WHOME - Internet Rumah Cepat & Stabil",
+    title: "MADUN NET - Internet Rumah Cepat & Stabil",
     description: "Penyedia layanan internet rumah terpercaya dengan koneksi cepat dan stabil.",
   },
   robots: {

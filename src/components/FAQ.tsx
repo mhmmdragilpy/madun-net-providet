@@ -28,7 +28,7 @@ export default function FAQ() {
         },
         {
             question: 'Apakah kuota internet unlimited?',
-            answer: 'Ya! Semua paket WHOME menawarkan kuota unlimited tanpa FUP (Fair Usage Policy). Nikmati internet sepuasnya tanpa khawatir kehabisan kuota.',
+            answer: 'Ya! Semua paket MADUN NET menawarkan kuota unlimited tanpa FUP (Fair Usage Policy). Nikmati internet sepuasnya tanpa khawatir kehabisan kuota.',
         },
     ];
 
@@ -51,7 +51,7 @@ export default function FAQ() {
                         Pertanyaan yang <span className="text-gradient">Sering Diajukan</span>
                     </h2>
                     <p className="text-lg text-foreground-muted">
-                        Temukan jawaban untuk pertanyaan umum tentang layanan WHOME
+                        Temukan jawaban untuk pertanyaan umum tentang layanan MADUN NET
                     </p>
                 </div>
 
@@ -106,7 +106,7 @@ export default function FAQ() {
                             <p className="text-sm text-foreground-muted">Tim kami siap membantu Anda 24/7</p>
                         </div>
                         <a
-                            href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_ADMIN}?text=Halo, saya ingin bertanya tentang layanan WHOME`}
+                            href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_ADMIN}?text=Halo, saya ingin bertanya tentang layanan MADUN NET`}
                             className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-green-500 to-green-600 text-white font-semibold rounded-full hover:shadow-lg hover:shadow-green-500/30 transition-all hover:scale-105"
                         >
                             <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">

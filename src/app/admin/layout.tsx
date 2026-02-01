@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Admin Dashboard - WHOME',
+    title: 'Admin Dashboard - MADUN NET',
     robots: {
         index: false,
         follow: false,
@@ -23,14 +23,15 @@ export default function AdminLayout({
                     <div className="flex items-center justify-between h-16">
                         <Link href="/admin" className="flex items-center gap-3">
                             <Image
-                                src="/logo.png"
-                                alt="WHOME Logo"
+                                src="/icon.jpeg"
+                                alt="MADUN NET Logo"
                                 width={48}
                                 height={48}
+                                className="rounded-lg"
                             />
                             <div>
                                 <h1 className="font-extrabold text-foreground tracking-wider font-[family-name:var(--font-orbitron)]">
-                                    WHOME <span className="text-primary">Admin</span>
+                                    MADUN NET <span className="text-primary">Admin</span>
                                 </h1>
                                 <p className="text-xs text-foreground-muted">Dashboard Management</p>
                             </div>

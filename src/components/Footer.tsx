@@ -7,7 +7,7 @@ export default function Footer() {
     return (
         <footer className="relative bg-foreground text-white overflow-hidden">
             {/* Background gradient */}
-            <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900"></div>
+            <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900"></div>
             <div className="absolute top-0 left-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
             <div className="absolute bottom-0 right-0 w-96 h-96 bg-secondary/10 rounded-full blur-3xl translate-x-1/2 translate-y-1/2"></div>
 
@@ -17,14 +17,14 @@ export default function Footer() {
                     <div className="md:col-span-1">
                         <Link href="/" className="flex items-center gap-2 mb-6 group">
                             <Image
-                                src="/logo.png"
-                                alt="WHOME Logo"
+                                src="/icon.jpeg"
+                                alt="MADUN NET Logo"
                                 width={80}
                                 height={80}
-                                className="group-hover:scale-105 transition-transform"
+                                className="group-hover:scale-105 transition-transform rounded-lg"
                             />
                             <div>
-                                <span className="text-2xl font-extrabold text-white block tracking-wider font-[family-name:var(--font-orbitron)]">WHOME</span>
+                                <span className="text-2xl font-extrabold text-white block tracking-wider font-[family-name:var(--font-orbitron)]">MADUN NET</span>
                                 <span className="text-xs text-white/50">Internet Provider</span>
                             </div>
                         </Link>
@@ -83,9 +83,10 @@ export default function Footer() {
                         </h4>
                         <ul className="space-y-3">
                             {[
-                                { label: 'Paket Hemat 10 Mbps', price: 'Rp150.000' },
-                                { label: 'Paket Keluarga 15 Mbps', price: 'Rp200.000' },
-                                { label: 'Paket Pro 25 Mbps', price: 'Rp250.000' },
+                                { label: 'Paket 10 Mbps', price: 'Rp150.000' },
+                                { label: 'Paket 20 Mbps', price: 'Rp250.000' },
+                                { label: 'Paket 30 Mbps', price: 'Rp350.000' },
+                                { label: 'Paket 50 Mbps', price: 'Rp450.000' },
                             ].map((service, index) => (
                                 <li key={index} className="text-white/60">
                                     <span className="block text-sm">{service.label}</span>
@@ -103,9 +104,9 @@ export default function Footer() {
                         </h4>
                         <ul className="space-y-4">
                             {[
-                                { icon: 'M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z', text: '085117088518' },
-                                { icon: 'M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z', text: 'info@whome.id' },
-                                { icon: 'M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z', text: 'Tanjung Priok, Jakarta' },
+                                { icon: 'M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z', text: '+62 878-2303-0960' },
+                                { icon: 'M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z', text: 'info@madunnet.id' },
+                                { icon: 'M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z', text: 'Jakarta, Indonesia' },
                             ].map((contact, index) => (
                                 <li key={index} className="flex items-start gap-3 text-white/60">
                                     <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center flex-shrink-0">
@@ -124,7 +125,7 @@ export default function Footer() {
                 <div className="mt-16 pt-8 border-t border-white/10">
                     <div className="flex flex-col md:flex-row items-center justify-between gap-4">
                         <p className="text-white/40 text-sm">
-                            © {currentYear} WHOME Internet. All rights reserved.
+                            © {currentYear} MADUN NET Internet. All rights reserved.
                         </p>
                         <div className="flex items-center gap-2 text-white/40 text-sm">
                             <span>Developed with ❤️ by</span>

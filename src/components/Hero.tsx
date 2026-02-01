@@ -42,8 +42,8 @@ export default function Hero() {
                                 <path d="M2 10C50 2 150 2 198 10" stroke="url(#underline-gradient)" strokeWidth="4" strokeLinecap="round" />
                                 <defs>
                                     <linearGradient id="underline-gradient" x1="0" y1="0" x2="200" y2="0">
-                                        <stop stopColor="#dc2626" />
-                                        <stop offset="1" stopColor="#2563eb" />
+                                        <stop stopColor="#f97316" />
+                                        <stop offset="1" stopColor="#374151" />
                                     </linearGradient>
                                 </defs>
                             </svg>
@@ -84,10 +84,10 @@ export default function Hero() {
                         </Link>
                     </div>
 
-                    {/* Stats - Updated to match actual data (30 customers) */}
+                    {/* Stats */}
                     <div className="grid grid-cols-3 gap-4 md:gap-8 max-w-xl mx-auto">
                         <div className="group p-4 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all cursor-default">
-                            <div className="text-3xl md:text-4xl font-bold text-white mb-1 group-hover:scale-110 transition-transform">30<span className="text-primary">+</span></div>
+                            <div className="text-3xl md:text-4xl font-bold text-white mb-1 group-hover:scale-110 transition-transform">50<span className="text-primary">+</span></div>
                             <div className="text-white/50 text-xs md:text-sm">Pelanggan</div>
                         </div>
                         <div className="group p-4 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all cursor-default">

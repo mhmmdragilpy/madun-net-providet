@@ -124,11 +124,11 @@ export function PricingCard({ package_, isPopular = false, delay = 0 }: PricingC
     );
 }
 
-// Static packages data - Updated descriptions
+// MADUN NET Static packages data
 const staticPackages: Package[] = [
     {
         id: '1',
-        name: 'Hemat',
+        name: '10',
         speed_mbps: 10,
         price: 150000,
         features: [
@@ -141,12 +141,12 @@ const staticPackages: Package[] = [
     },
     {
         id: '2',
-        name: 'Keluarga',
-        speed_mbps: 15,
-        price: 200000,
+        name: '20',
+        speed_mbps: 20,
+        price: 250000,
         is_popular: true,
         features: [
-            'Kecepatan hingga 15 Mbps',
+            'Kecepatan hingga 20 Mbps',
             'Unlimited Quota',
             'Support 24/7',
             'Cocok untuk 5-10 Device',
@@ -155,14 +155,28 @@ const staticPackages: Package[] = [
     },
     {
         id: '3',
-        name: 'Pro',
-        speed_mbps: 25,
-        price: 250000,
+        name: '30',
+        speed_mbps: 30,
+        price: 350000,
         features: [
-            'Kecepatan hingga 25 Mbps',
+            'Kecepatan hingga 30 Mbps',
             'Unlimited Quota',
             'Support 24/7',
-            'Cocok untuk 10+ Device',
+            'Cocok untuk 10-15 Device',
+            'Priority Support',
+        ],
+        created_at: new Date().toISOString(),
+    },
+    {
+        id: '4',
+        name: '50',
+        speed_mbps: 50,
+        price: 450000,
+        features: [
+            'Kecepatan hingga 50 Mbps',
+            'Unlimited Quota',
+            'Support 24/7',
+            'Cocok untuk 15+ Device',
             'Priority Support',
         ],
         created_at: new Date().toISOString(),
@@ -176,7 +190,7 @@ export default function PricingSection() {
             <div className="absolute top-0 left-0 w-72 h-72 bg-primary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
             <div className="absolute bottom-0 right-0 w-72 h-72 bg-secondary/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2"></div>
 
-            <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
                 {/* Section Header */}
                 <div className="text-center mb-12 md:mb-16">
                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
@@ -193,8 +207,8 @@ export default function PricingSection() {
                     </p>
                 </div>
 
-                {/* Pricing Cards */}
-                <div className="grid md:grid-cols-3 gap-6 items-stretch">
+                {/* Pricing Cards - 4 columns for desktop */}
+                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
                     {staticPackages.map((pkg, index) => (
                         <PricingCard
                             key={pkg.id}

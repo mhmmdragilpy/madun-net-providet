@@ -5,11 +5,11 @@ import { supabase, Package, isSupabaseConfigured } from '@/lib/supabase';
 import { useAppStore } from '@/stores/useAppStore';
 import { validateWhatsAppNumber, createWhatsAppLink, formatPrice } from '@/lib/utils';
 
-// Static packages data (Updated: removed Free Router WiFi, installation cost 250k)
+// MADUN NET Static packages data
 const packages: Package[] = [
     {
         id: '1',
-        name: 'Hemat',
+        name: '10',
         speed_mbps: 10,
         price: 150000,
         features: ['Kecepatan hingga 10 Mbps', 'Unlimited Quota', 'Support 24/7', 'Cocok untuk 1-5 Device'],
@@ -17,18 +17,26 @@ const packages: Package[] = [
     },
     {
         id: '2',
-        name: 'Keluarga',
-        speed_mbps: 15,
-        price: 200000,
-        features: ['Kecepatan hingga 15 Mbps', 'Unlimited Quota', 'Support 24/7', 'Cocok untuk 5-10 Device'],
+        name: '20',
+        speed_mbps: 20,
+        price: 250000,
+        features: ['Kecepatan hingga 20 Mbps', 'Unlimited Quota', 'Support 24/7', 'Cocok untuk 5-10 Device'],
         created_at: new Date().toISOString(),
     },
     {
         id: '3',
-        name: 'Pro',
-        speed_mbps: 25,
-        price: 250000,
-        features: ['Kecepatan hingga 25 Mbps', 'Unlimited Quota', 'Support 24/7', 'Cocok untuk 10+ Device', 'Priority Support'],
+        name: '30',
+        speed_mbps: 30,
+        price: 350000,
+        features: ['Kecepatan hingga 30 Mbps', 'Unlimited Quota', 'Support 24/7', 'Cocok untuk 10-15 Device', 'Priority Support'],
+        created_at: new Date().toISOString(),
+    },
+    {
+        id: '4',
+        name: '50',
+        speed_mbps: 50,
+        price: 450000,
+        features: ['Kecepatan hingga 50 Mbps', 'Unlimited Quota', 'Support 24/7', 'Cocok untuk 15+ Device', 'Priority Support'],
         created_at: new Date().toISOString(),
     },
 ];
@@ -116,7 +124,7 @@ export default function RegistrationForm() {
             const packagePrice = pkg ? formatPrice(pkg.price) : 'Rp0';
 
             // Create WhatsApp message (simple format for better compatibility)
-            const message = `*PENDAFTARAN INTERNET WHOME*
+            const message = `*PENDAFTARAN INTERNET MADUN NET*
 
 *Data Pelanggan Baru:*
 - Nama: ${formData.fullName}
@@ -131,11 +139,11 @@ export default function RegistrationForm() {
 Mohon diproses untuk survei lokasi dan instalasi.
 
 Terima kasih!
-_Dikirim via WHOME Website_`;
+_Dikirim via MADUN NET Website_`;
 
             // Redirect to WhatsApp
             const whatsappLink = createWhatsAppLink(
-                process.env.NEXT_PUBLIC_WHATSAPP_ADMIN || '085117088518',
+                process.env.NEXT_PUBLIC_WHATSAPP_ADMIN || '6287823030960',
                 message
             );
 
