@@ -23,6 +23,11 @@ export const metadata: Metadata = {
   description: "Penyedia layanan internet rumah terpercaya dengan koneksi cepat dan stabil. Paket mulai dari Rp150.000/bulan dengan kecepatan hingga 50 Mbps.",
   keywords: ["internet rumah", "wifi rumah", "provider internet", "MADUN NET", "internet cepat", "internet murah"],
   authors: [{ name: "MADUN NET" }],
+  icons: {
+    icon: "/icon.jpeg",
+    shortcut: "/icon.jpeg",
+    apple: "/icon.jpeg",
+  },
   openGraph: {
     title: "MADUN NET - Internet Rumah Cepat & Stabil",
     description: "Penyedia layanan internet rumah terpercaya dengan koneksi cepat dan stabil.",
