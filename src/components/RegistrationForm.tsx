@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, FormEvent } from 'react';
-import { supabase, Package, isSupabaseConfigured } from '@/lib/supabase';
+import { Package } from '@/lib/types';
 import { useAppStore } from '@/stores/useAppStore';
 import { validateWhatsAppNumber, createWhatsAppLink, formatPrice } from '@/lib/utils';
 
@@ -104,17 +104,6 @@ export default function RegistrationForm() {
         setIsSubmitting(true);
 
         try {
-            // Submit to Supabase if configured
-            if (isSupabaseConfigured()) {
-                await supabase.from('leads').insert({
-                    full_name: formData.fullName.trim(),
-                    whatsapp: formData.whatsapp.trim(),
-                    address: formData.address.trim(),
-                    package_id: formData.packageId,
-                    status: 'new_lead',
-                });
-            }
-
             setIsSuccess(true);
 
             // Get selected package info

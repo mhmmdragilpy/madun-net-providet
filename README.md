@@ -1,50 +1,39 @@
-# MADUN NET - Modern ISP Management Platform
+# MADUN NET - Website Landing Page ISP
 
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
 ![Next.js](https://img.shields.io/badge/Next.js-16.1-black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.0-38B2AC)
-![Supabase](https://img.shields.io/badge/Supabase-Database-green)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**MADUN NET** adalah platform manajemen layanan penyedia internet (ISP) yang modern dan responsif. Aplikasi ini dirancang untuk memudahkan pengelolaan paket layanan, pendaftaran calon pelanggan (Leads), dan pemantauan status instalasi melalui dashboard admin yang interaktif.
+**MADUN NET** adalah website landing page modern untuk penyedia layanan internet (ISP). Website ini sepenuhnya static dan dapat di-deploy sebagai front-end only website tanpa memerlukan database atau backend.
 
 ---
 
 ## 🚀 Tech Stack
 
-Project ini dibangun menggunakan teknologi terkini untuk memastikan performa yang cepat dan maintainability yang baik.
-
 | Category | Technology | Description |
 |----------|------------|-------------|
-| **Frontend** | [Next.js 16 (App Router)](https://nextjs.org/) | Framework React modern untuk server-side rendering dan static generation. |
-| **Language** | [TypeScript](https://www.typescriptlang.org/) | Superset JavaScript dengan static typing untuk keamanan kode. |
-| **Styling** | [Tailwind CSS v4](https://tailwindcss.com/) | Utility-first CSS framework untuk desain cepat dan fleksibel. |
-| **State Management** | [Zustand](https://zustand-demo.pmnd.rs/) | Manajemen state global yang ringan dan scalable. |
-| **Backend / DB** | [Supabase](https://supabase.com/) | Backend-as-a-Service (BaaS) untuk database PostgreSQL dan realtime subscriptions. |
-| **Icons** | [Lucide React](https://lucide.dev/) | Koleksi icon yang bersih dan konsisten. |
+| **Frontend** | [Next.js 16 (App Router)](https://nextjs.org/) | Framework React modern untuk static generation. |
+| **Language** | [TypeScript](https://www.typescriptlang.org/) | Superset JavaScript dengan static typing. |
+| **Styling** | [Tailwind CSS v4](https://tailwindcss.com/) | Utility-first CSS framework. |
+| **State Management** | [Zustand](https://zustand-demo.pmnd.rs/) | Manajemen state ringan. |
 
 ---
 
 ## ✨ Fitur Utama
 
-Berikut adalah fitur-fitur unggulan yang telah diimplementasikan dalam **MADUN NET**:
-
-- **Landing Page Modern**: Halaman depan yang informatif menampilkan paket layanan dan keunggulan provider.
-- **Sistem Pendaftaran (Leads)**: Formulir pendaftaran calon pelanggan yang terintegrasi langsung dengan database.
-  - Validasi input pengguna.
-  - Penyimpanan data lokasi (Latitude/Longitude).
-- **Admin Dashboard**: Pusat kontrol untuk administrator.
-  - **Manajemen Leads**: Melihat, memfilter, dan memperbarui status calon pelanggan (New Lead, Surveying, Installed).
-  - **Statistik Ringkas**: Overview cepat mengenai performa penjualan.
-- **Manajemen Paket Internet**: Struktur data yang fleksibel untuk berbagai jenis paket (Speed, Price, Features).
-- **Responsive Design**: Tampilan yang optimal di berbagai perangkat (Desktop, Tablet, Mobile).
+- **Landing Page Modern**: Halaman depan informatif dengan desain premium menampilkan paket layanan dan keunggulan provider.
+- **Formulir Pendaftaran**: Form pendaftaran calon pelanggan yang terintegrasi langsung ke WhatsApp admin.
+  - Validasi input pengguna
+  - Redirect otomatis ke WhatsApp dengan pesan terformat
+- **Paket Internet**: Menampilkan 4 paket internet (10/20/30/50 Mbps) dengan harga dan fitur lengkap.
+- **Responsive Design**: Tampilan optimal di berbagai perangkat (Desktop, Tablet, Mobile).
+- **Static Export**: Dapat di-deploy ke platform hosting statis seperti Vercel, Netlify, GitHub Pages, dll.
 
 ---
 
 ## 🛠️ Prerequisites
-
-Sebelum memulai, pastikan Anda telah menginstal tools berikut di komputer Anda:
 
 - **Node.js**: Versi 18.x atau lebih baru.
 - **npm**: Biasanya sudah terinstall bersama Node.js.
@@ -54,8 +43,6 @@ Sebelum memulai, pastikan Anda telah menginstal tools berikut di komputer Anda:
 
 ## 📦 Installation & Getting Started
 
-Ikuti langkah-langkah berikut untuk menjalankan project ini di environment lokal Anda.
-
 ### 1. Clone Repository
 ```bash
 git clone https://github.com/mhmmdragilpy/madun-net-providet.git
@@ -63,44 +50,79 @@ cd madun-net-providet
 ```
 
 ### 2. Install Dependencies
-Install semua library yang dibutuhkan menggunakan npm:
 ```bash
 npm install
 ```
 
 ### 3. Setup Environment Variables
-Buat file `.env.local` di root directory project Anda. Anda bisa menyalin format dari contoh jika ada, atau tambahkan konfigurasi berikut:
-
-> **Note**: Dapatkan URL dan ANON KEY dari dashboard project Supabase Anda.
+Buat file `.env` atau `.env.local` di root directory:
 
 ```bash
-NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+# WhatsApp Admin - MADUN NET
+NEXT_PUBLIC_WHATSAPP_ADMIN=6287823030960
 ```
 
+Ganti nomor di atas dengan nomor WhatsApp admin yang akan menerima pendaftaran.
+
 ### 4. Menjalankan Development Server
-Jalankan server lokal dalam mode development:
 ```bash
 npm run dev
 ```
 
-Buka [http://localhost:3000](http://localhost:3000) di browser Anda untuk melihat hasilnya.
+Buka [http://localhost:3000](http://localhost:3000) di browser Anda.
+
+### 5. Build untuk Production
+```bash
+npm run build
+```
 
 ---
 
-## 📸 Screenshots
+## 🌐 Deploy
 
-| Landing Page | Admin Dashboard |
-|:---:|:---:|
-| *(Placeholder: Masukkan Screenshot Landing Page)* | *(Placeholder: Masukkan Screenshot Admin Dashboard)* |
-| **Registration Form** | **Mobile View** |
-| *(Placeholder: Masukkan Screenshot Form)* | *(Placeholder: Masukkan Screenshot Mobile)* |
+Website ini dapat di-deploy ke berbagai platform hosting:
+
+### Vercel (Recommended)
+1. Push repository ke GitHub
+2. Connect ke Vercel
+3. Deploy otomatis
+
+### Static Export
+Tambahkan di `next.config.ts`:
+```typescript
+const nextConfig = {
+  output: 'export',
+};
+```
+
+Kemudian jalankan `npm run build` dan upload folder `out` ke hosting statis Anda.
+
+---
+
+## 📁 Struktur Proyek
+
+```
+madun-net/
+├── src/
+│   ├── app/
+│   │   ├── (public)/
+│   │   │   ├── daftar/     # Halaman pendaftaran
+│   │   │   ├── layout.tsx
+│   │   │   └── page.tsx    # Landing page
+│   │   ├── globals.css
+│   │   └── layout.tsx
+│   ├── components/         # Komponen UI
+│   ├── lib/               # Utility functions
+│   └── stores/            # State management
+├── public/                # Static assets
+└── package.json
+```
 
 ---
 
 ## 🤝 Contributing
 
-Kontribusi sangat diterima! Jika Anda ingin memperbaiki bug atau menambahkan fitur baru:
+Kontribusi sangat diterima! 
 
 1. Fork repository ini.
 2. Buat branch fitur baru (`git checkout -b feature/AmazingFeature`).
@@ -112,7 +134,7 @@ Kontribusi sangat diterima! Jika Anda ingin memperbaiki bug atau menambahkan fit
 
 ## 📄 License
 
-Project ini didistribusikan di bawah lisensi MIT. Lihat file `LICENSE` untuk informasi lebih lanjut.
+Project ini didistribusikan di bawah lisensi MIT.
 
 ---
 

@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { formatPrice } from '@/lib/utils';
-import { Package } from '@/lib/supabase';
+import { Package } from '@/lib/types';
 import { useAppStore } from '@/stores/useAppStore';
 
 interface PricingCardProps {
