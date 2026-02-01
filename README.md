@@ -1,4 +1,4 @@
-# Whome - Modern ISP Management Platform
+# MADUN NET - Modern ISP Management Platform
 
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
 ![Next.js](https://img.shields.io/badge/Next.js-16.1-black)
@@ -7,9 +7,7 @@
 ![Supabase](https://img.shields.io/badge/Supabase-Database-green)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**Whome** adalah platform manajemen layanan penyedia internet (ISP) yang modern dan responsif. Aplikasi ini dirancang untuk memudahkan pengelolaan paket layanan, pendaftaran calon pelanggan (Leads), dan pemantauan status instalasi melalui dashboard admin yang interaktif.
-
-[**Live Demo**](https://whome-provider.vercel.app)
+**MADUN NET** adalah platform manajemen layanan penyedia internet (ISP) yang modern dan responsif. Aplikasi ini dirancang untuk memudahkan pengelolaan paket layanan, pendaftaran calon pelanggan (Leads), dan pemantauan status instalasi melalui dashboard admin yang interaktif.
 
 ---
 
@@ -30,7 +28,7 @@ Project ini dibangun menggunakan teknologi terkini untuk memastikan performa yan
 
 ## ✨ Fitur Utama
 
-Berikut adalah fitur-fitur unggulan yang telah diimplementasikan dalam **Whome**:
+Berikut adalah fitur-fitur unggulan yang telah diimplementasikan dalam **MADUN NET**:
 
 - **Landing Page Modern**: Halaman depan yang informatif menampilkan paket layanan dan keunggulan provider.
 - **Sistem Pendaftaran (Leads)**: Formulir pendaftaran calon pelanggan yang terintegrasi langsung dengan database.
@@ -60,8 +58,8 @@ Ikuti langkah-langkah berikut untuk menjalankan project ini di environment lokal
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/mhmmdragilpy/whome.git
-cd whome
+git clone https://github.com/mhmmdragilpy/madun-net-providet.git
+cd madun-net-providet
 ```
 
 ### 2. Install Dependencies

@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import RegistrationForm from '@/components/RegistrationForm';
 
 export const metadata: Metadata = {
-    title: 'Daftar Langganan - WHOME',
-    description: 'Daftar layanan internet rumah WHOME sekarang. Proses cepat, biaya instalasi Rp250.000, dan tanpa kontrak.',
+    title: 'Daftar Langganan - MADUN NET',
+    description: 'Daftar layanan internet rumah MADUN NET sekarang. Proses cepat, biaya instalasi Rp250.000, dan tanpa kontrak.',
 };
 
 export default function DaftarPage() {
@@ -26,7 +26,7 @@ export default function DaftarPage() {
                         </div>
 
                         <h1 className="text-3xl md:text-4xl font-extrabold text-foreground mb-4 leading-tight">
-                            Daftar <span className="text-gradient">Langganan</span> WHOME
+                            Daftar <span className="text-gradient">Langganan</span> MADUN NET
                         </h1>
 
                         <p className="text-base md:text-lg text-foreground-muted mb-6">

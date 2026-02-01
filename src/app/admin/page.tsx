@@ -133,7 +133,7 @@ export default function AdminDashboard() {
             {/* Page Title */}
             <div>
                 <h1 className="text-2xl font-bold text-foreground">Dashboard Admin</h1>
-                <p className="text-foreground-muted">Kelola data pelanggan WHOME</p>
+                <p className="text-foreground-muted">Kelola data pelanggan MADUN NET</p>
             </div>
 
             {/* Stats Cards */}
